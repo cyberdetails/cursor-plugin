@@ -1,0 +1,14 @@
+{
+  "name": "cyberdetails",
+  "version": "1.0.0",
+  "description": "Look up known vulnerabilities and check whether a software version or a dependency file is affected, using the public CyberDetails database.",
+  "author": {
+    "name": "CyberDetails",
+    "email": "contact@cyberdetails.org"
+  },
+  "homepage": "https://cyberdetails.org/mcp-guide",
+  "repository": "https://github.com/cyberdetails/cursor-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["security", "vulnerabilities", "cve", "dependencies", "known-exploited", "mcp"],
+  "logo": "assets/logo.png"
+}
